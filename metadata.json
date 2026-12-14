@@ -1,0 +1,6 @@
+{
+  "name": "Lugha Translator",
+  "description": "Learn Spanish with English and Kiswahili translations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
